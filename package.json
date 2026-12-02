@@ -55,7 +55,7 @@
     "@emnapi/core": "1.11.3",
     "@emnapi/runtime": "1.11.3",
     "@pagefind/default-ui": "^1.6.0",
-    "@storybook-astro/framework": "^1.18.0",
+    "@storybook-astro/framework": "^1.19.0",
     "@storybook/addon-docs": "^10.6.2",
     "@storybook/addon-themes": "^10.6.2",
     "@storybook/builder-vite": "^10.6.2",
