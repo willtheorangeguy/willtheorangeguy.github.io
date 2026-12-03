@@ -446,13 +446,16 @@
     <script>
       function playVideo(container) {
         var videoId = container.getAttribute("data-video-id");
+        if (!/^[A-Za-z0-9_-]{11}$/.test(videoId)) {
+          return;
+        }
         var iframe = document.createElement("iframe");
         iframe.setAttribute("width", "1280");
         iframe.setAttribute("height", "720");
         iframe.setAttribute(
           "src",
           "https://www.youtube.com/embed/" +
-            videoId +
+            encodeURIComponent(videoId) +
             "?autoplay=1&controls=0&modestbranding&rel=0&loop=1"
         );
         iframe.setAttribute("frameborder", "0");

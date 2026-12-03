@@ -40,14 +40,16 @@
     "fflate": "^0.7.5",
     "postcss-selector-parser": "^7.1.6",
     "undici": "^8.12.2",
-    "@astrojs/astro2tsx": "0.1.5"
+    "@astrojs/astro2tsx": "0.1.5",
+    "minimatch@>=7": "^11.0.9"
   },
   "pnpm": {
     "overrides": {
       "fflate": "^0.7.5",
       "postcss-selector-parser": "^7.1.6",
       "undici": "^8.12.2",
-      "@astrojs/astro2tsx": "0.1.5"
+      "@astrojs/astro2tsx": "0.1.5",
+      "minimatch@>=7": "^11.0.9"
     }
   },
   "devDependencies": {
