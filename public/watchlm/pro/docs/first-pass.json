@@ -1,0 +1,260 @@
+{
+  "Small 2": {
+    "params": 26400,
+    "int8": [
+      0.468,
+      0.347,
+      2.5882,
+      2.4652,
+      2.1648,
+      0.6082,
+      0.4551
+    ],
+    "samples": {
+      "I'll be home": " in an hour.",
+      "Can we": " check the schedule in five minutes.",
+      "The weather": " is set for six in the evening.",
+      "I think": " we can talk in the morning.",
+      "Once upon a time": ", there was a little girl was a probs ma",
+      "I ran for": " 31 minutes today.",
+      "Please send": " the email before you leave."
+    }
+  },
+  "Plus 2": {
+    "params": 68400,
+    "int8": [
+      0.4186,
+      0.291,
+      2.1549,
+      2.0279,
+      1.7403,
+      0.409,
+      0.4403
+    ],
+    "samples": {
+      "I'll be home": " in five minutes.",
+      "Can we": " go for a ride on Friday?",
+      "The weather": " is cool and bright in the morning.",
+      "I think": " we can try again after work.",
+      "Once upon a time": ", there was a little girl named Lily. She was so happy",
+      "I ran for": " 30 seconds this morning.",
+      "Please send": " the email before you leave."
+    }
+  },
+  "Pro 2": {
+    "params": 154176,
+    "int8": [
+      0.4158,
+      0.2881,
+      1.9323,
+      1.7994,
+      1.5037,
+      0.383,
+      0.4315
+    ],
+    "samples": {
+      "I'll be home": " in five minutes.",
+      "Can we": " go for a walk in ten minutes?",
+      "The weather": " is cold and windy today.",
+      "I think": " we can talk in a few days.",
+      "Once upon a time": ", there was a little girl named Lily. She was so happy",
+      "I ran for": " 2 seconds this morning.",
+      "Please send": " the email before you leave."
+    }
+  },
+  "Swift 3": {
+    "params": 12480,
+    "int8": [
+      0.6215,
+      0.483,
+      2.9595,
+      2.8976,
+      2.527,
+      1.3449,
+      0.5902
+    ],
+    "samples": {
+      "I'll be home": " in five minutes.",
+      "Can we": " catch up in an hour.",
+      "The weather": " for the message.",
+      "I think": " you for took ris morning I wel you later today.",
+      "Once upon a time": ", Let's call you in five minutes.",
+      "I ran for": " 37 seconds today.",
+      "Please send": "er."
+    },
+    "int4": [
+      0.9613,
+      0.7762,
+      3.3975,
+      3.3238,
+      2.9098,
+      1.7833,
+      0.9368
+    ],
+    "pruned": [
+      2.9787,
+      2.377,
+      4.7222,
+      4.6471,
+      4.0281,
+      3.5423,
+      2.3338
+    ]
+  },
+  "Small 3": {
+    "params": 26400,
+    "int8": [
+      0.4848,
+      0.3505,
+      2.6492,
+      2.5599,
+      2.2266,
+      0.7463,
+      0.5146
+    ],
+    "samples": {
+      "I'll be home": " in five minutes.",
+      "Can we": " catch up in five minutes.",
+      "The weather": " is planned for conted to conting",
+      "I think": " we can try again this week.",
+      "Once upon a time": ", there was a little girl composet and conting ",
+      "I ran for": " 20 minutes.",
+      "Please send": " the email."
+    },
+    "int4": [
+      0.604,
+      0.5071,
+      2.9,
+      2.8127,
+      2.4421,
+      1.0372,
+      0.5888
+    ],
+    "pruned": [
+      1.9078,
+      1.8099,
+      4.0449,
+      3.9712,
+      3.4813,
+      2.7359,
+      1.4441
+    ]
+  },
+  "Plus 3": {
+    "params": 68400,
+    "int8": [
+      0.4226,
+      0.293,
+      2.3298,
+      2.2214,
+      1.8459,
+      0.4469,
+      0.4687
+    ],
+    "samples": {
+      "I'll be home": " on Friday.",
+      "Can we": " go for a walk after work?",
+      "The weather": " is cool and bright in the morning.",
+      "I think": " we can meet in the morning.",
+      "Once upon a time": ", there was a little girl named Sarah. They start and compla",
+      "I ran for": " 20 minutes today.",
+      "Please send": " the email before you leave."
+    },
+    "int4": [
+      0.4834,
+      0.321,
+      2.503,
+      2.3945,
+      1.9937,
+      0.583,
+      0.4986
+    ],
+    "pruned": [
+      0.7318,
+      0.6335,
+      3.1709,
+      3.0717,
+      2.4899,
+      1.4372,
+      0.9235
+    ]
+  },
+  "Pro 3": {
+    "params": 154176,
+    "int8": [
+      0.4231,
+      0.2932,
+      2.1346,
+      1.9855,
+      1.5928,
+      0.4061,
+      0.4635
+    ],
+    "samples": {
+      "I'll be home": " in 29 minutes.",
+      "Can we": " go for a walk in an hour?",
+      "The weather": " is rainy tomorrow.",
+      "I think": " we can talk in the morning.",
+      "Once upon a time": ", there was a little girl named Lily. She loved to play with her toys. They were happy and said, ",
+      "I ran for": " 41 minutes.",
+      "Please send": " the email before dinner."
+    },
+    "int4": [
+      0.4586,
+      0.3057,
+      2.2644,
+      2.1073,
+      1.6863,
+      0.4601,
+      0.5146
+    ],
+    "pruned": [
+      0.5916,
+      0.6152,
+      2.6149,
+      2.4521,
+      1.9599,
+      0.8018,
+      0.6775
+    ]
+  },
+  "Ultra 3": {
+    "params": 295680,
+    "int8": [
+      0.4261,
+      0.2908,
+      2.0047,
+      1.8575,
+      1.4651,
+      0.3996,
+      0.468
+    ],
+    "samples": {
+      "I'll be home": " in five minutes.",
+      "Can we": " play tennis tomorrow?",
+      "The weather": " is cold and windy today.",
+      "I think": " we can talk before lunch.",
+      "Once upon a time": ", there was a little girl named Lily. She loved to play with her toys and her mom and dad. She said",
+      "I ran for": " 52 minutes.",
+      "Please send": " the email before work."
+    },
+    "int4": [
+      0.4569,
+      0.3093,
+      2.153,
+      1.9737,
+      1.5555,
+      0.4298,
+      0.4724
+    ],
+    "pruned": [
+      0.4972,
+      0.4076,
+      2.2871,
+      2.1335,
+      1.6966,
+      0.5425,
+      0.591
+    ]
+  }
+}
