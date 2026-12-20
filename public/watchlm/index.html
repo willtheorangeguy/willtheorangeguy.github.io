@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WatchLM &amp; WatchLM Pro — Offline language models for Garmin</title>
+<meta name="description" content="Try 13 tiny language models in your browser. Explore WatchLM and WatchLM Pro, two offline Garmin watch apps built for the Forerunner 170.">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="catalog.js"></script><script defer src="engine.js"></script><script defer src="site.js"></script>
+</head>
+<body>
+<header><nav class="wrap">
+<a class="brand" href="#top"><img src="mark.svg" alt="" width="38" height="38">WatchLM</a>
+<div class="links"><a href="#apps">The apps</a><a href="#lab">Model lab</a><a href="#field">Field tests</a></div>
+<a class="outline" href="https://huggingface.co/collections/willtheorangeguy/watchlm-pro-6b2758663473c3782c1c7865">Hugging Face <span>↗</span></a>
+</nav></header>
+<main id="top">
+<section class="hero"><div class="wrap split">
+<div class="intro"><div class="eyebrow"><i></i> Garmin Connect IQ · Research preview</div>
+<h1>Language models<br>on your <em>wrist.</em></h1>
+<p>WatchLM and WatchLM Pro generate text directly on a Garmin Forerunner 170. Leave your phone at home. The models run offline.</p>
+<div class="actions"><a class="solid" href="#lab">Try a model <span>→</span></a><a class="textlink" href="#apps">Compare the apps ↓</a></div>
+</div>
+<div class="art">
+<svg id="contours" viewBox="0 0 760 700" aria-hidden="true"></svg>
+<div class="device" role="img" aria-label="Illustration of a watch displaying an example completion">
+<div class="strap"></div><div class="crown"></div><div class="keys"></div>
+<div class="rim"><div class="ticks"></div><div class="face">
+<div class="watchTitle"><i></i> WATCHLM <strong id="watchEdition">PRO</strong></div>
+<div class="sample"><span id="start">I'll be home</span><br><b id="suffix">in five minutes.</b></div>
+<div class="watchMeta" id="watchMeta">PLUS 3 · INT8</div>
+</div></div></div>
+<div class="switch" aria-label="Switch preview"><button id="classic" aria-pressed="false">WatchLM</button><button id="pro" aria-pressed="true">WatchLM Pro</button></div>
+</div>
+</div></section>
+<section class="wrap section" id="apps">
+<div class="eyebrow">01 / The apps</div>
+<h2>Choose your watch app.</h2>
+<div class="twins">
+<article><div class="cap"><img src="mark.svg" width="42" height="42" alt=""><small>v0.5.0</small></div>
+<h3>WatchLM</h3><p>Explore how small a language model can get. Switch between character models and experimental transformers on the watch.</p>
+<ul><li>Five custom English character models</li><li>Preset prompts and custom text entry</li><li>Greedy and warm sampling</li><li>No Connect IQ permissions requested</li></ul>
+<button data-model="Plus">Try WatchLM Plus <span>→</span></button>
+</article>
+<article class="dark"><div class="cap"><img src="mark.svg" width="42" height="42" alt=""><small>v0.3.0</small></div>
+<h3>WatchLM <em>Pro</em></h3><p>Complete a message, compare your last two runs or preview a timer. Choose a generation 2 or generation 3 build.</p>
+<ul><li>Subword models with Full and Quick search</li><li>Saved prompts, completions and benchmarks</li><li>Activity summaries from local watch data</li><li>English timer requests with confirmation</li></ul>
+<button data-model="Plus 3">Try WatchLM Pro <span>→</span></button>
+</article>
+</div>
+<p class="note">Both watch apps are private research previews. The model weights are public. A model download alone cannot be installed on a watch.</p>
+</section>
+<section id="lab"><div class="wrap section">
+<div class="eyebrow">02 / Model lab</div>
+<h2>Finish a sentence.</h2>
+<p class="lead">Try all 13 custom models. Inference runs in this tab after the selected weights load. Your prompt stays on your device.</p>
+<div class="workbench">
+<div class="settings"><label for="select">Model</label><select id="select"></select>
+<dl><div><dt>Parameters</dt><dd id="params"></dd></div><div><dt>Vocabulary</dt><dd id="vocab"></dd></div><div><dt>Hidden units</dt><dd id="width"></dd></div></dl>
+<a id="repo" class="textlink">View on Hugging Face ↗</a></div>
+<form id="generate">
+<label for="prompt">Your prompt</label><div class="input"><input id="prompt" type="text" value="I'll be home" required maxlength="96" autocomplete="off" placeholder="Start a sentence…"><button class="solid" id="go">Generate →</button></div>
+<div class="chips"><button type="button">I'll be home</button><button type="button">Can we</button><button type="button">Once upon a time</button></div>
+<div class="result"><small>Completion</small><p aria-live="polite"><span id="before"></span><b id="after">Ready to generate</b></p></div>
+<div class="meta"><span id="status">INT8 · Greedy · Up to 32 tokens</span><button type="button" id="copy" disabled>Copy text</button></div>
+</form></div>
+<p class="note">This browser demo uses simulated INT8 rounding and full vocabulary search. Predictions can repeat or invent facts. The demo has no access to your watch.</p>
+</div></section>
+<section class="wrap section" id="field">
+<div class="eyebrow">03 / Field tests</div><h2>Measured on the watch.</h2>
+<p class="lead">The original WatchLM models generate one character per token. Here’s how they ran on a Forerunner 170 with Greedy 32 selected.</p>
+<div class="results"><div class="chart"><div class="heading"><small>Model</small><small>Characters / sec</small><small>Memory</small></div><div id="bars"></div></div>
+<aside><small>WatchLM Pro · v0.1.0</small><h3>29 to 93 seconds</h3><p>That’s how long three early Pro models took to finish “I'll be home”. Small 2 finished first. Pro 2 took the longest.</p><p>The newer engine and generation 3 models have passed simulator checks. Physical speed and battery life still need testing.</p></aside></div>
+<p class="note">Single owner-reported runs. The chart measures decoding after the first token and sampled app memory. Pro timings include startup, so the two tests aren’t directly comparable.</p>
+</section>
+</main>
+<footer><div class="wrap"><a class="brand" href="#top"><img src="mark.svg" width="32" height="32" alt="">WatchLM</a><a href="https://williamvdg.me/">William Vandergraaf ↗</a><a href="https://huggingface.co/collections/willtheorangeguy/watchlm-6b2709f3af7c7852ad361542">WatchLM models ↗</a><a href="https://huggingface.co/collections/willtheorangeguy/watchlm-pro-6b2758663473c3782c1c7865">Pro models ↗</a></div></footer>
+</body></html>
